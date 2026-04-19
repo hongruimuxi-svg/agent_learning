@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.tmp/
+.localappdata/
+.env
+.env.*
+*.log
+.idea
