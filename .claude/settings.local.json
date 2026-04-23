@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pip list)",
+      "Bash(pip install *)",
+      "Bash(/d/code/agent_learning/.venv/Scripts/python.exe -m pip install -r requirements.txt)",
+      "Bash(/d/code/agent_learning/.venv/Scripts/pip.exe install *)",
+      "Bash(/d/miniconda3/python.exe *)"
+    ]
+  }
+}
